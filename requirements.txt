@@ -1,0 +1,7 @@
+pandas
+openai
+streamlit
+pytest
+prefect
+pyyaml
+matplotlib
